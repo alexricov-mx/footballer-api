@@ -1,0 +1,97 @@
+{
+  "hero": {
+    "title": "Gestiona Torneos de Fútbol Profesionalmente",
+    "subtitle": "La plataforma más completa para organizar competiciones deportivas",
+    "description": "Desde torneos escolares hasta ligas profesionales, nuestra tecnología te ayuda a gestionar cada aspecto de tus competiciones futbolísticas.",
+    "callToAction": {
+      "text": "Comenzar Ahora",
+      "link": "/auth/login"
+    }
+  },
+  "carousel": {
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2000&h=1200&q=80",
+        "alt": "Estadio de fútbol moderno con césped verde y gradas llenas",
+        "title": "Estadios Profesionales",
+        "description": "Gestiona tus eventos en los mejores escenarios deportivos"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1551698618-1dfe5d97d256?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2000&h=1200&q=80",
+        "alt": "Jugadores celebrando un gol en un partido de fútbol profesional",
+        "title": "Momentos Épicos",
+        "description": "Captura y organiza los mejores momentos del deporte"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1606925797300-0b35e9d1794e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2000&h=1200&q=80",
+        "alt": "Balón de fútbol en el césped de un estadio al atardecer",
+        "title": "Pasión por el Fútbol",
+        "description": "Donde la pasión se encuentra con la organización profesional"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1508098682722-e99c43a406b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2000&h=1200&q=80",
+        "alt": "Vista aérea de un campo de fútbol con líneas perfectamente marcadas",
+        "title": "Organización Perfecta",
+        "description": "Cada detalle cuenta en la gestión deportiva profesional"
+      }
+    ]
+  },
+  "features": [
+    {
+      "icon": "oi-trophy",
+      "title": "Gestión de Torneos",
+      "description": "Crea y administra torneos completos con equipos, partidos y estadísticas en tiempo real.",
+      "highlight": true
+    },
+    {
+      "icon": "oi-people",
+      "title": "Equipos y Jugadores",
+      "description": "Registra equipos, gestiona plantillas y mantén actualizados los datos de todos los participantes."
+    },
+    {
+      "icon": "oi-graph",
+      "title": "Estadísticas Avanzadas",
+      "description": "Genera reportes detallados, tablas de posiciones y análisis de rendimiento automáticamente."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Carlos Mendoza",
+      "role": "Director Liga Municipal",
+      "message": "Esta plataforma revolucionó la gestión de nuestros torneos. Ahora todo es más eficiente y profesional.",
+      "rating": 5
+    },
+    {
+      "name": "María González",
+      "role": "Coordinadora Deportiva",
+      "message": "La facilidad de uso y las características avanzadas hacen que organizar torneos sea un placer.",
+      "rating": 5
+    }
+  ],
+  "stats": [
+    {
+      "number": "500+",
+      "label": "Torneos Organizados"
+    },
+    {
+      "number": "2,500+",
+      "label": "Equipos Registrados"
+    },
+    {
+      "number": "15,000+",
+      "label": "Partidos Jugados"
+    },
+    {
+      "number": "50,000+",
+      "label": "Jugadores Activos"
+    }
+  ],
+  "contact": {
+    "title": "¿Necesitas Ayuda?",
+    "description": "Nuestro equipo está listo para apoyarte en la organización de tus torneos.",
+    "email": "soporte@api-footballer.com",
+    "phone": "+52 (555) 123-4567",
+    "address": "Av. Deportiva #123, Ciudad de México"
+  },
+  "lastUpdated": "2025-01-05T21:04:00Z"
+}
